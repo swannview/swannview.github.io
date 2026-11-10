@@ -1,0 +1,628 @@
+# DVR Client Notes: all guides
+
+# SwannView Plus for Windows: what it does, which recorders it fits and what end of life means
+
+URL: https://swannview.github.io/index.html
+Updated: 2026-11-10
+
+SwannView Plus for Windows is the free PC client for a group of older Swann DVR and NVR recorders. Its last build dates from 2017 and the vendor has marked it end of life. This guide covers what still works, how to install it and what to move to.
+
+## Key facts
+
+- Current version: 1.02.00.50
+- Release date: 22 May 2017
+- Status: End of life, no updates or patches
+- Price: Free download
+- Install: Client module only
+- Checked: 2026-11-10
+
+SwannView Plus for Windows is a free desktop client that shows live video and recordings from 18 older recorder models, from the DVR-1500 to the NVR-8000 series. The vendor has declared it end of life: the current build, 1.02.00.50, keeps working as it is, but there will be no further updates, fixes or features.
+
+## What the PC client is for
+
+SwannView Plus for Windows is the program you install on a PC to watch the cameras of a supported recorder without sitting in front of the recorder's own monitor. It connects over the network, shows live views and lets you browse recordings. The download is free and comes from the vendor's support library, not from a store, and you can reach it through our [download page for the Windows client](download.html).
+The client belongs to an older generation of recorders. The vendor lists these models on its download article: DVR-1500, 1525, 1550, 1575, 4300, 4350, 4500, 4900, 8075, 8050, HDR-8050, HDR8-8200, NVR-7000, 7090, 7095, 7200, 7250 and 8000. If your recorder is not on that list, this is probably not the right program; newer systems use the Swann Security apps instead, compared side by side on the [SwannView Plus vs Swann Security page](vs-swann-security.html).
+
+## End of life in plain terms
+
+The vendor's article, last updated on 23 April 2025, says the PC software has reached end of life. In practice that means three things: the program keeps working as it does today, no new features will arrive, and no security patches or bug fixes will be released. The current build is 1.02.00.50, released on 22 May 2017.
+For a home user with a supported recorder on the local network this is less dramatic than it sounds. The recorder still records on its own disk whether or not the PC client is open. What you lose is any future fix, so problems that exist now will stay. Our [review of the Windows client](review.html) weighs whether it is still worth installing.
+
+## Limits the vendor states
+
+- The client shows the substream only, a lower quality stream chosen for stability.
+- Do not change camera settings from the PC on recorders that support H.265; use the recorder's own menu.
+- For evidence, copy recordings straight from the recorder to a USB drive. The substream recordings are meant for mobile playback.
+- During setup, only the Client module is needed. The other modules are offered as is and are not supported.
+
+## Pages in this guide
+
+- Download: Version, date, the 18 recorders and what to tick during setup.
+- Review: What still works, the limits, and a score.
+- Install guide: Install, connect, and avoid the modules you do not need.
+- Password reset: Read the recorder MAC address in the client to start a reset.
+- Display fix: Blurry text or a window that runs off the screen on high DPI displays.
+- Alternatives: The vendor's newer PC, Mac and phone apps, and USB export.
+
+> It still runs, and it still shows your cameras.
+Just do not expect it to change again.
+
+
+## FAQ
+
+**Is SwannView Plus for Windows free?**
+
+Yes. The vendor offers it as a free download in its support library, with no licence key and no published price. Both the current build and a previous version are linked on the same article.
+
+**Is the PC client still supported?**
+
+No. The vendor has marked it end of life, so there will be no updates, patches or new features. The program itself keeps working as it is, and customer service can talk you through other options.
+
+**Which recorders does it work with?**
+
+The vendor lists 18 models: DVR-1500, 1525, 1550, 1575, 4300, 4350, 4500, 4900, 8075, 8050, HDR-8050, HDR8-8200, NVR-7000, 7090, 7095, 7200, 7250 and 8000. Recorders that pair with the Swann Security app use different software.
+
+**Can I use the PC client to save footage for the police?**
+
+The vendor advises against it. The client works with the substream, which is meant for mobile playback, so copy recordings directly from the recorder to a USB drive when you need evidence.
+
+**What is the latest version?**
+
+Version 1.02.00.50, released on 22 May 2017. Because the program is end of life, no newer build is expected.
+
+## Sources
+
+- [Vendor support article: SwannView Plus for Windows (versions, recorders, end of life)](https://support.swann.com/hc/en-us/articles/4639366091929-SwannView-Plus-for-Windows)
+- [Vendor help center home page](https://support.swann.com/hc/en-us)
+- [Vendor guide: playback recordings on SwannView Plus software](https://support.swann.com/hc/en-us/articles/4738262035097)
+
+
+---
+
+# SwannView Plus download for Windows: version 1.02.00.50 and what to install
+
+URL: https://swannview.github.io/download.html
+Updated: 2026-11-10
+
+The SwannView Plus download for Windows is free and comes from the vendor's support library. Here is what you get, which recorders it fits, what end of life means for the download, and the short install routine.
+
+## Key facts
+
+- Version: 1.02.00.50
+- Released: 22 May 2017
+- Price: Free, no licence key
+- Installer size: Not published by the vendor
+- Modules to install: Client only
+- Checked: 2026-11-10
+
+The SwannView Plus download for Windows is version 1.02.00.50, released on 22 May 2017 and offered free on the vendor's support site, with the previous version linked below it. The program is end of life, so this is the final build. During setup you only need the Client module.
+
+## What you get
+
+The SwannView Plus download for Windows is a desktop installer for the PC client that connects to a supported recorder and shows its cameras. The vendor's article links the current version, 1.02.00.50 from 22 May 2017, plus a previous version for anyone who needs the older build. The same article links the software user guide, which is the reference for menu names once the program is installed.
+There is no trial, no licence key and no paid edition. The vendor does not publish an installer size or a list of supported Windows versions on the download article, so this page does not guess either. If the program misbehaves on a modern screen, the [display scaling fix](display-fix.html) is the first thing to try.
+
+## Check your recorder first
+
+The download is only useful for the recorder models the vendor names: DVR-1500, 1525, 1550, 1575, 4300, 4350, 4500, 4900, 8075, 8050, HDR-8050, HDR8-8200, NVR-7000, 7090, 7095, 7200, 7250 and 8000. The model number is on the label of the recorder, and the vendor's help center has a guide for finding it.
+If your recorder pairs with the Swann Security phone app, it belongs to a newer family and the newer desktop app is the one to download. The differences are laid out on the [comparison with Swann Security for PC](vs-swann-security.html).
+
+## End of life and what it means for the download
+
+The vendor states that the PC client has reached end of life. The program continues to function as it is, but no updates or patches will follow. That makes 1.02.00.50 the last version you will be able to download, and it is the one to keep a copy of if you rely on it.
+The vendor's own advice still applies: the client shows the substream only, camera settings on H.265 recorders should be changed from the recorder's menu, and recordings needed as evidence should be copied from the recorder to USB.
+
+## Install in four steps
+
+1. Open the vendor article: Use the button on this page to reach the support article and download the current version, 1.02.00.50.
+2. Run the installer: Start the downloaded setup file on the Windows PC that is on the same network as the recorder.
+3. Tick only Client: When the installer lists modules, select the Client module. The other modules are optional and unsupported.
+4. Connect the recorder: Open the client and add your recorder, following the user guide linked on the download article. The [install guide](install-guide.html) covers the details.
+
+
+## FAQ
+
+**Where is the official download?**
+
+On the vendor's support article for the Windows client, in its Firmware and Software Updates section. The button on this page leads there; this site does not host any installer.
+
+**Is there a Mac version?**
+
+The Windows article covers Windows only. For a Mac, the vendor offers other apps such as SwannView Link for Mac and the Swann Security desktop app, depending on your recorder.
+
+**How big is the installer?**
+
+The vendor does not state the installer size on the download article. It also does not publish a list of supported Windows versions for this build.
+
+**Can I still get an older version?**
+
+Yes. The download article links a previous version under the current one. Use it only if the current build does not work with your recorder.
+
+**Do I need a licence key?**
+
+No. The client is free, and the vendor publishes no price or licence terms for it.
+
+## Sources
+
+- [Vendor support article: SwannView Plus for Windows download and notes](https://support.swann.com/hc/en-us/articles/4639366091929-SwannView-Plus-for-Windows)
+- [Vendor help center home page](https://support.swann.com/hc/en-us)
+
+
+---
+
+# SwannView Plus for Windows review: a free viewer that still runs but will not change
+
+URL: https://swannview.github.io/review.html
+Updated: 2026-11-10
+
+A SwannView Plus review in 2026 is really a question of whether a free, end of life PC client is still worth installing. For the 18 recorders it supports, it does the basic job; its limits are the ones the vendor writes down.
+
+## Key facts
+
+- Score: 5.4 / 10
+- Price: Free
+- Last build: 1.02.00.50, May 2017
+- Status: End of life
+- Video: Substream only
+- Playback: Local network only
+
+SwannView Plus for Windows scores 5.4 out of 10. It is free and still connects to the 18 older recorders it was made for, but it is end of life, shows only the lower quality substream and plays back recordings only on the local network. Install it if you own one of those recorders; do not use it for evidence.
+
+## Verdict (5.4/10)
+
+For owners of a DVR-1500 to NVR-8000 series recorder, the client is still the vendor's own way to watch cameras on a Windows PC, and it costs nothing. Its weaknesses are permanent: a 2017 build, no future fixes, substream video only and no remote playback. Use it as a convenient monitor at home and keep the recorder's USB export for anything important.
+
+## Who this SwannView Plus review is for
+
+This SwannView Plus review is for people who own one of the recorders the vendor lists for the Windows client: DVR-1500, 1525, 1550, 1575, 4300, 4350, 4500, 4900, 8075, 8050, HDR-8050, HDR8-8200, NVR-7000, 7090, 7095, 7200, 7250 and 8000. For those boxes, the client is the vendor's PC option. For anything newer, the score below matters less, because a different app applies.
+The score is based only on what the vendor publishes about the program, not on lab tests. Where the vendor is silent, for example on supported Windows versions, the review says so.
+
+## What still works
+
+The vendor's article states that the software continues to function as it is. You can install it, connect to a supported recorder on your network and watch the cameras live. Playback of recordings is supported over a local network connection, according to the vendor's playback guide, and the client is where you read the recorder's MAC address when you need a [recorder password reset](password-reset.html).
+Two versions are offered: 1.02.00.50 from May 2017 and an earlier build. The user guide is linked on the same page, which matters because the program will not get new help text.
+
+## The limits
+
+The biggest one is end of life: no updates, no patches, no features. Next, the client shows only the substream, a lighter stream the vendor chose for stability, so the picture is below what the recorder actually stores. The vendor also warns against changing camera settings from the PC on H.265 recorders, because the results may vary, and its troubleshooting article on remote playback confirms that playing recordings back away from home is not supported.
+Finally, the installer contains extra modules besides Client. The vendor calls them optional and unsupported, so leave them unticked. The [install guide](install-guide.html) shows where that choice comes up.
+
+## Pros and cons
+
+Pros:
+- Free, with no account or key
+- Comes from the vendor's own support library
+- Supports 18 older DVR and NVR models
+- Shows the MAC address needed for a password reset
+- User guide and a previous version still downloadable
+Cons:
+- End of life: no fixes or patches
+- Substream only, so lower quality video
+- Playback only on the local network
+- Camera settings on H.265 recorders should not be changed from it
+- No published Windows version support or installer size
+
+## When to choose something else
+
+If your recorder works with the Swann Security app, the newer desktop app is the better fit; the [comparison with Swann Security](vs-swann-security.html) explains the differences. If you want to view cameras away from home, a phone app is more practical. The full list of options is on the [alternatives page](alternatives.html).
+
+
+## FAQ
+
+**Is SwannView Plus still worth installing?**
+
+Yes, if you own one of the 18 recorders it supports and want to watch them on a Windows PC at home. It is free and still runs. It is not worth relying on for evidence, remote playback or future fixes.
+
+**Why is the picture lower quality than on the recorder?**
+
+The vendor limits the client to the substream for stability. The substream is a lighter stream intended for mobile viewing, so it looks softer than the main recording.
+
+**Can I play back recordings remotely with the PC client?**
+
+No. The vendor's playback guide supports playback over a local network connection only, and a separate troubleshooting article covers the remote playback limitation.
+
+**Is the program safe to use if it gets no patches?**
+
+The vendor says no further patches will be released, so any existing issue will remain. Keep the recorder on your home network, use a strong recorder password and avoid simple ones like admin or 1234, as the vendor advises.
+
+**What does the 5.4 score reflect?**
+
+It weighs a free, working viewer for older recorders against its permanent limits: end of life, substream only and local playback only. It is an editorial judgement from the vendor's published facts, not a benchmark.
+
+## Sources
+
+- [Vendor support article: SwannView Plus for Windows (end of life, substream, H.265 note)](https://support.swann.com/hc/en-us/articles/4639366091929-SwannView-Plus-for-Windows)
+- [Vendor guide: playback recordings on SwannView Plus software](https://support.swann.com/hc/en-us/articles/4738262035097)
+- [Vendor troubleshooting: unable to play back videos remotely using SwannView Plus software](https://support.swann.com/hc/en-us/articles/19474326818457-Unable-to-playback-videos-remotely-using-SwannView-Plus-software)
+- [Vendor guide: how to reset the password of your recorder](https://support.swann.com/hc/en-us/articles/13816897467033-How-to-Reset-the-Password-of-Your-Recorder)
+
+
+---
+
+# How to install SwannView Plus on Windows and connect your recorder
+
+URL: https://swannview.github.io/install-guide.html
+Updated: 2026-11-10
+
+To install SwannView Plus on Windows you download the free installer, tick only the Client module and add your recorder from the same network. This guide follows the vendor's notes and points out the settings to leave alone.
+
+## Key facts
+
+- Installer: Version 1.02.00.50
+- Module to tick: Client
+- Other modules: Optional, unsupported
+- Network: Same network as the recorder
+- Camera settings: Change on the recorder, not the PC
+- Checked: 2026-11-10
+
+To install SwannView Plus on Windows, download version 1.02.00.50 from the vendor's support article, run the installer and select only the Client module. Then open the client on a PC on the same network as the recorder and add the recorder as the linked user guide describes.
+
+## Before you start
+
+To install SwannView Plus on Windows you need three things: the model number of your recorder, a PC on the same home network, and the recorder's login details. Check the model against the list on the [download page](download.html); the client only targets the DVR-1500 to NVR-8000 series models the vendor names.
+Have the recorder password ready. If it is lost, you will first need to reach the client to read the MAC address, which the [password reset guide](password-reset.html) explains.
+- Recorder model on the vendor's list
+- Windows PC on the same network as the recorder
+- Recorder username and password
+- The software user guide, linked from the download article
+
+## Install and connect step by step
+
+1. Download the installer: Open the vendor's article for the Windows client and download the current version, 1.02.00.50. Keep the previous version link in mind only as a fallback.
+2. Run setup: Start the downloaded file. Windows may ask for permission to make changes; allow it if the file came from the vendor's site.
+3. Select the Client module only: The installer offers several modules. Tick Client, which is the part that connects to the recorder and shows live video and footage, and leave the rest unticked.
+4. Finish and open the client: Complete the setup and start the program from the Start menu.
+5. Add your recorder: Add the recorder from the client using the steps in the vendor's user guide, then sign in with the recorder's username and password.
+6. Check the device list: Once connected, Device Management lists the recorder. This is also where the vendor's reset article tells you to read its MAC address.
+
+## Settings to leave alone
+
+The vendor warns not to change camera settings from the PC on recorders that support H.265, because the results may vary. Use the recorder's own menu on its monitor for those changes. The client also shows the substream only, so do not try to raise the quality from the PC; the limit is deliberate.
+For footage you may need to hand over, skip the client entirely and copy the recording from the recorder to a USB drive. The vendor states that substream recordings are meant for mobile playback, not for evidence.
+
+## If the window looks wrong
+
+On a laptop or a 4K monitor the program can look blurry, have text cut off or run past the screen edge. That is Windows display scaling, and the vendor has a short fix for it, covered on the [display scaling fix page](display-fix.html).
+
+## Viewing from outside the home
+
+The vendor's playback guide supports playback through the software on a local network connection only. The vendor also has an article on reaching a recorder by hostname, but for viewing away from home the phone apps are the simpler route. The options are on the [alternatives page](alternatives.html).
+
+
+## FAQ
+
+**Which modules should I install?**
+
+Only the Client module. The vendor says it is the part that connects to the recorder and shows images and footage, and that the other modules are optional, provided as is and not supported.
+
+**Why does the client not find my recorder?**
+
+First check that the recorder model is on the vendor's list and that the PC is on the same network. If the model is newer, it likely needs the Swann Security desktop app instead.
+
+**Can I change camera settings from the PC?**
+
+On recorders that support H.265 the vendor says not to, because the results may vary. Make those changes in the recorder's own menu.
+
+**Where do I find the menu names?**
+
+In the software user guide linked from the vendor's download article. Since the program will not be updated, that guide stays accurate for the current build.
+
+**Can I install it on more than one PC?**
+
+The vendor publishes no licence limit for the free client. Each PC still needs network access to the recorder and the recorder login.
+
+## Sources
+
+- [Vendor support article: SwannView Plus for Windows (Client module, H.265 and USB notes)](https://support.swann.com/hc/en-us/articles/4639366091929-SwannView-Plus-for-Windows)
+- [Vendor guide: playback recordings on SwannView Plus software](https://support.swann.com/hc/en-us/articles/4738262035097)
+- [Vendor guide: access the DVR or NVR using a hostname in SwannView Plus](https://support.swann.com/hc/en-us/articles/4738459123737)
+
+
+---
+
+# SwannView Plus password reset: find the recorder MAC address and start the reset
+
+URL: https://swannview.github.io/password-reset.html
+Updated: 2026-11-10
+
+A SwannView Plus password reset starts in the PC client: you read the recorder's MAC address there, because that address is usually the recovery code. Then you follow the reset steps the vendor gives for your recorder model.
+
+## Key facts
+
+- Recovery code: Usually the recorder's MAC address
+- Where to read it: Device Management in the client
+- Computer: Windows or Mac on the same network
+- Next step: Model specific reset article
+- Avoid: Simple passwords like admin or 1234
+- Checked: 2026-11-10
+
+For a SwannView Plus password reset, install the client on a computer on the same network as the recorder and read the recorder's MAC address under Device Management. The vendor uses that address as the recovery code, so enter your model number on its recorder reset article and follow the instructions it shows.
+
+## Which password you are resetting
+
+A SwannView Plus password reset almost always means the recorder password, the one the DVR or NVR asks for when you log in at its monitor or from the PC client. It is not the same as a Swann Security account password, which belongs to the newer phone app and is reset by email from the app.
+If you have both kinds of equipment, check which login is failing before you start. The newer account reset has its own article, and mixing the two up only wastes time.
+
+## Get the recovery code step by step
+
+1. Install the client: Install the PC client on a computer on the same network as the recorder. The [install guide](install-guide.html) covers setup with the Client module only.
+2. Open Device Management: In the client, open Device Management. The vendor's reset article for this client points there to read the recorder's details.
+3. Write down the MAC address: Note the recorder's MAC address exactly as shown. The vendor describes it as the usual recovery code for a recorder reset.
+4. Find your model number: Read the model on the recorder label. The vendor's reset page asks for the numeric part, for example 5580 for a DVR16-5580.
+5. Follow the model's reset steps: Enter the model number on the vendor's recorder reset article and follow the instructions it returns for your recorder.
+6. Set a strong password: Choose a password that is not a simple pattern. Keep a note of the MAC address for next time.
+
+## If the client cannot connect
+
+The client must reach the recorder over the network to show its MAC address. If it cannot, check that the recorder model is supported (the list is on the [download page](download.html)) and that the PC and recorder share the same network. A program window that looks broken is usually display scaling, covered on the [display fix page](display-fix.html), not a network fault.
+The vendor's help center also has articles on reading a recorder's MAC address from a router or an Android device, linked from its recorder reset article. Those can help when the PC route fails.
+
+## Choose a password that holds
+
+The vendor's own reset articles warn against simple passwords such as admin or 1234, because they are the first ones automated attacks try. That warning matters more for this client, since it gets no further security patches. A long, unique recorder password is the main protection you control.
+
+
+## FAQ
+
+**What is the recovery code for my recorder?**
+
+The vendor says it is usually the recorder's MAC address. You can read it in Device Management in the PC client when the PC is on the same network as the recorder.
+
+**Does the PC client reset the password itself?**
+
+No. The client is where you read the MAC address. The reset is then done with the model specific steps the vendor's recorder reset article gives.
+
+**How do I enter my model number on the reset page?**
+
+Enter only the numeric part of the model. The vendor's example shows DVR16-5580 entered as 5580, not with prefixes such as SWDVK or SWDVR.
+
+**Is this the same as resetting my Swann Security app password?**
+
+No. That account password is reset from the app with a link sent to your registered email address. It does not change the recorder password.
+
+**What if I cannot reach the recorder from a PC?**
+
+The vendor has other articles on finding the MAC address from your router or an Android device, linked from its recorder reset page. Customer service is the last resort.
+
+## Sources
+
+- [Vendor guide: SwannView Plus password reset](https://support.swann.com/hc/articles/4638399759385)
+- [Vendor guide: how to reset the password of your recorder](https://support.swann.com/hc/en-us/articles/13816897467033-How-to-Reset-the-Password-of-Your-Recorder)
+- [Vendor guide: how to reset the password of your Swann Security account](https://support.swann.com/hc/en-us/articles/4638458462745-How-to-Reset-the-Password-of-Your-Swann-Security-Account)
+
+
+---
+
+# SwannView Plus not working right: display scaling, playback and other common problems
+
+URL: https://swannview.github.io/display-fix.html
+Updated: 2026-11-10
+
+When SwannView Plus is not working right, the cause is usually one of four known limits: Windows display scaling, remote playback, the substream quality cap or camera settings on H.265 recorders. Here is what the vendor says about each.
+
+## Key facts
+
+- Blurry or cut off window: Disable display scaling on high DPI settings
+- Where: Program Properties, Compatibility tab
+- Remote playback: Not supported, local network only
+- Video quality: Substream only, by design
+- H.265 recorders: Change camera settings on the recorder
+- Checked: 2026-11-10
+
+If SwannView Plus is not working right and the window looks blurry, cut off or too large, open the program's Properties, go to the Compatibility tab and tick Disable display scaling on high DPI settings, then restart it. Remote playback and lower picture quality are vendor limits, not faults, and will not be fixed because the client is end of life.
+
+## Blurry text or a window that runs off the screen
+
+The most common reason SwannView Plus is not working right on a modern PC is Windows display scaling. On high resolution screens Windows enlarges text and icons; older programs that were not built for this can show blurry or clipped text, windows that extend past the edge of the screen, or other odd graphics. The vendor's display scaling article describes exactly these symptoms.
+If your Windows display setting is above 100 percent, Windows is resizing what the program draws. The fix below tells Windows to stop doing that for this one program, without changing the rest of your desktop.
+1. Find the program: Right click the client's shortcut or program file.
+2. Open Properties: Choose Properties from the menu.
+3. Go to Compatibility: Open the Compatibility tab.
+4. Tick the scaling option: Tick Disable display scaling on high DPI settings and apply.
+5. Restart the client: Close the program and open it again. It should now draw correctly.
+
+## Recordings will not play back away from home
+
+The vendor's playback guide supports playback through the software on a local network connection only, and a separate troubleshooting article covers being unable to play back remotely. This is a design limit of the client, and the end of life notice means it will not change. For viewing from outside the house, the phone apps on the [alternatives page](alternatives.html) are the practical route.
+
+## The picture looks softer than on the recorder
+
+The client shows the substream only, which the vendor chose for stability. The substream is a lighter stream meant for mobile viewing, so it looks less sharp than the main recording on the recorder's disk. There is no setting in the client to change this. When you need full quality footage, for example for an insurer or the police, copy the recording from the recorder to a USB drive, as the vendor advises.
+
+## Camera settings behave oddly on H.265 recorders
+
+On recorders that support H.265, the vendor says not to change camera settings from the PC because the results may vary. Use the recorder's own menu on its monitor instead. If settings already changed in a way you did not expect, set them again from the recorder.
+
+## Other problems
+
+If the client will not connect at all, check that your recorder is on the supported list on the [download page](download.html) and that the PC is on the same network. A forgotten recorder password needs the MAC address route in the [password reset guide](password-reset.html). If the extra modules from the installer cause trouble, uninstall and reinstall with only Client ticked; the vendor does not support the others.
+Because no patches are coming, a problem that none of these steps fix is unlikely to be fixed in the software. The vendor's customer service team offers to help with a move to other solutions.
+
+
+## FAQ
+
+**Why does the client look blurry on my laptop?**
+
+Windows display scaling is enlarging a program that was not designed for it. Tick Disable display scaling on high DPI settings in the program's Properties, Compatibility tab, then restart it.
+
+**Will the vendor fix display problems in a new version?**
+
+No. The client is end of life and the vendor has said no further updates or patches will be released. The compatibility setting is the fix.
+
+**Why can I not play recordings when I am away from home?**
+
+The vendor supports playback through the software only on a local network connection. Use a phone app for remote viewing, or play the footage back once you are home.
+
+**Why is the video quality low?**
+
+The client is limited to the substream for stability. Full quality footage should be copied from the recorder to a USB drive.
+
+**Can I change the recording resolution from the PC?**
+
+On recorders that support H.265 the vendor advises against changing camera settings from the PC. Use the recorder's own menu.
+
+## Sources
+
+- [Vendor article: display scaling, why it can make software look weird and what to do](https://support.swann.com/hc/en-us/articles/4803852689049)
+- [Vendor troubleshooting: unable to play back videos remotely using SwannView Plus software](https://support.swann.com/hc/en-us/articles/19474326818457-Unable-to-playback-videos-remotely-using-SwannView-Plus-software)
+- [Vendor guide: playback recordings on SwannView Plus software](https://support.swann.com/hc/en-us/articles/4738262035097)
+- [Vendor support article: SwannView Plus for Windows (substream and H.265 notes)](https://support.swann.com/hc/en-us/articles/4639366091929-SwannView-Plus-for-Windows)
+
+
+---
+
+# SwannView Plus vs Swann Security for PC: which desktop app fits your recorder
+
+URL: https://swannview.github.io/vs-swann-security.html
+Updated: 2026-11-10
+
+SwannView Plus vs Swann Security is not really a choice between two apps for the same box. Each one serves a different generation of recorders, so your model number decides. This page sets the two side by side from the vendor's own articles.
+
+## Key facts
+
+- Older client: 1.02.00.50, end of life
+- Newer app: Windows 10 or later, Mac in beta (VMX)
+- Decided by: Your recorder model
+- Price: Both free downloads
+- Newer app support: Installation and P2P setup only
+- Checked: 2026-11-10
+
+In SwannView Plus vs Swann Security, the recorder decides: the older client serves 18 DVR and NVR models from the DVR-1500 to NVR-8000 series, while the Swann Security desktop app serves recorders that pair with the Swann Security phone app. The older client is end of life; the newer app is current but has limited support.
+
+## The short answer
+
+SwannView Plus vs Swann Security comes down to the label on your recorder. If it is one of the models listed for the older client, that is the desktop program built for it. If the recorder was set up with the Swann Security phone app, the newer desktop app, including its VMX version, is the one to use. The vendor does not state that the newer app supports the older recorders, so do not assume it.
+Both are free downloads from the vendor's support library. The older one can be fetched through our [download page](download.html).
+
+## Side by side
+
+|  | Older PC client | Swann Security desktop (VMX) |
+|---|---|---|
+| Recorders | 18 listed models, DVR-1500 to NVR-8000 | Recorders paired with the Swann Security app |
+| Windows | Versions not published | Windows 10 or later |
+| Mac | No, Windows article only | Yes, VMX for Mac in beta |
+| Status | End of life, last build May 2017 | Current |
+| Video | Substream only | Not stated on the setup article |
+| Connection | Local network, hostname article exists | P2P setup |
+| Vendor support | No updates or patches | Installation and P2P setup only |
+| Price | Free | Free |
+
+## Where the older client is the right pick
+
+If you own a supported older recorder, the end of life client is still the vendor's own PC program for it. It works on the local network, shows live views in substream quality and gives you the MAC address you need for a [recorder password reset](password-reset.html). The [full review](review.html) lists its limits.
+
+## Where the newer app is the right pick
+
+The vendor's VMX article sets the minimum at Windows 10 or later and labels the Mac build as beta. It limits support to installation and P2P connection setup, so advanced network setups and port forwarding are not covered. The app opens with default login details, and if you forget the password the vendor's fix is to uninstall, delete the user data when asked and reinstall, which also removes the recorders you added.
+Standalone cameras are a separate case: the vendor states that there is no supported software for viewing them on a PC or Mac.
+
+## Should you switch?
+
+Switching apps only makes sense if you also change recorders, since each app targets its own family. If your old recorder still records reliably, keep the old client for home viewing and add a phone app for viewing away from home. Other routes, including USB export, are on the [alternatives page](alternatives.html).
+
+
+## FAQ
+
+**Can the Swann Security desktop app connect to a DVR-4500 or NVR-7000?**
+
+The vendor does not say so on its setup articles. Those recorders are listed for the older Windows client; ask customer service before buying into a switch.
+
+**Which app runs on a Mac?**
+
+The VMX version of the newer app has a Mac build, which the vendor labels as beta. The older client's article is for Windows only.
+
+**Is either app paid?**
+
+No. Both are free downloads from the vendor's support library.
+
+**What Windows version does each need?**
+
+The newer app needs Windows 10 or later according to the vendor. The vendor does not publish supported Windows versions for the older client.
+
+**What happens to my recorders if I reset the newer app?**
+
+The vendor's fix for a forgotten app password is to uninstall, delete user data and reinstall. That removes the added recorders, so you have to add them again.
+
+## Sources
+
+- [Vendor guide: how to set up Swann Security (VMX) for PC and Mac](https://support.swann.com/hc/en-us/articles/6042698208793)
+- [Vendor guide: how to set up Swann Security for PC and Mac](https://support.swann.com/hc/en-us/articles/4715708219673)
+- [Vendor support article: SwannView Plus for Windows](https://support.swann.com/hc/en-us/articles/4639366091929-SwannView-Plus-for-Windows)
+- [Vendor FAQ: can I view my standalone camera on a PC or Mac](https://support.swann.com/hc/en-us/articles/29234992048153)
+
+
+---
+
+# SwannView Plus alternatives: other ways to view and save your recorder footage
+
+URL: https://swannview.github.io/alternatives.html
+Updated: 2026-11-10
+
+SwannView Plus alternatives depend on what you need: a PC app for a newer recorder, a phone app for viewing away from home, or a reliable way to save full quality footage. These are the options the vendor itself documents.
+
+## Key facts
+
+- Options listed: 6
+- Newer desktop app: Swann Security for PC and Mac
+- Mac option: VMX for Mac in beta
+- For evidence: USB export from the recorder
+- Standalone cameras: No PC or Mac software
+- Checked: 2026-11-10
+
+The main SwannView Plus alternatives are the vendor's newer Swann Security desktop app and its VMX version for recorders that pair with the Swann Security phone app, the phone apps for viewing away from home, SwannView Link for Mac, and USB export straight from the recorder for full quality footage. Which one fits depends on your recorder model.
+
+## Why look for SwannView Plus alternatives
+
+People look for SwannView Plus alternatives for three reasons: the client is end of life, it plays back recordings only on the local network, and it shows the lower quality substream. None of these will change, so if any of them blocks you, a different tool is the answer. If none of them matter to you, the old client is still the simplest choice for a supported recorder; see the [review](review.html) for that case.
+Check compatibility before you switch. The vendor ties each app to a recorder family and does not promise that the newer apps work with the older DVR-1500 to NVR-8000 series models.
+
+## The options
+
+The two Swann Security desktop guides cover the newer generation of recorders; the VMX article lists Windows 10 or later and a Mac build in beta. The phone apps suit viewing away from home. SwannView Link for Mac serves a different recorder family. The last entry is not an app at all: it is the vendor's guide to playing back recordings you copied off the recorder.
+
+## For evidence, use USB export
+
+The vendor's own advice for the old client is to retrieve recordings directly from the recorder over USB, because the substream footage the client sees is meant for mobile playback. That makes USB export the right alternative whenever quality matters, whatever app you use for viewing.
+
+## How to pick
+
+- Older recorder, viewing at home: keep the old client from the [download page](download.html).
+- Newer recorder paired with the phone app: use the Swann Security desktop app; see the [comparison](vs-swann-security.html).
+- Viewing away from home: a phone app.
+- Saving footage for insurers or police: USB export from the recorder.
+- Standalone cameras: the vendor states there is no supported PC or Mac software, so use the phone app.
+
+## When to ask the vendor
+
+The end of life notice invites owners to contact customer service to explore other solutions. Do that before buying new hardware, and have your model number ready. If your problem is a window that looks broken rather than a missing feature, the [display fix](display-fix.html) may be all you need.
+
+
+## FAQ
+
+**What replaced the old Windows client?**
+
+The vendor's current desktop software is Swann Security for PC and Mac, including the VMX version. It targets recorders that pair with the Swann Security app, not necessarily the older models.
+
+**Is there a Mac alternative?**
+
+Yes. VMX has a Mac build in beta, and SwannView Link for Mac serves another recorder family. Check which one your recorder uses.
+
+**What is the best way to save full quality footage?**
+
+Copy recordings directly from the recorder to a USB drive. The vendor recommends this over the PC client, whose substream footage is meant for mobile playback.
+
+**Can I view standalone cameras on a PC?**
+
+No. The vendor states there is no supported PC or Mac software for standalone cameras. Use the phone app.
+
+**Do any of these alternatives cost money?**
+
+The desktop apps and guides listed here are free downloads or free articles. Subscription plans for newer systems are a separate matter the vendor handles in the Swann Security app.
+
+## Sources
+
+- [Vendor guide: how to set up Swann Security for PC and Mac](https://support.swann.com/hc/en-us/articles/4715708219673)
+- [Vendor guide: how to set up Swann Security (VMX) for PC and Mac](https://support.swann.com/hc/en-us/articles/6042698208793)
+- [Vendor FAQ: can I view my standalone camera on a PC or Mac](https://support.swann.com/hc/en-us/articles/29234992048153)
+- [Vendor guide: how to play exported recordings on a computer](https://support.swann.com/hc/articles/4737865309081)
+- [Vendor support article: SwannView Plus for Windows (USB export advice)](https://support.swann.com/hc/en-us/articles/4639366091929-SwannView-Plus-for-Windows)

@@ -1,0 +1,21 @@
+# DVR Client Notes
+
+> An independent guide to the old Windows viewer for Swann DVR and NVR recorders: which recorders it supports, what end of life means for you, how to install it, and what to use instead.
+
+Independent guides to SwannView Plus by DVR Client Notes. Facts come from the vendor's pages on the date shown on each page.
+
+## Do it
+- [SwannView Plus download for Windows: version 1.02.00.50 and what to install](https://swannview.github.io/download.html): Free SwannView Plus download for Windows: version 1.02.00.50 from May 2017, the 18 supported recorders, end of life status and the install steps.
+- [How to install SwannView Plus on Windows and connect your recorder](https://swannview.github.io/install-guide.html): Install SwannView Plus on Windows step by step: get version 1.02.00.50, choose only the Client module, connect your recorder and avoid H.265 settings.
+- [SwannView Plus password reset: find the recorder MAC address and start the reset](https://swannview.github.io/password-reset.html): SwannView Plus password reset for older Swann recorders: read the MAC address in Device Management, use it as the recovery code, then reset by model.
+- [SwannView Plus not working right: display scaling, playback and other common problems](https://swannview.github.io/display-fix.html): SwannView Plus not working right on Windows? Fix blurry or oversized windows with the high DPI setting and understand the playback and substream limits.
+
+## Decide
+- [SwannView Plus for Windows review: a free viewer that still runs but will not change](https://swannview.github.io/review.html): SwannView Plus for Windows reviewed: free, end of life since the 2025 notice, substream only, local playback, 18 supported recorders. Score and verdict.
+
+## Compare
+- [SwannView Plus vs Swann Security for PC: which desktop app fits your recorder](https://swannview.github.io/vs-swann-security.html): SwannView Plus vs Swann Security for PC and Mac: supported recorders, Windows and Mac versions, end of life status, connection and support compared.
+- [SwannView Plus alternatives: other ways to view and save your recorder footage](https://swannview.github.io/alternatives.html): SwannView Plus alternatives from the vendor: Swann Security for PC and Mac, VMX, phone apps, SwannView Link for Mac and USB export of recordings.
+
+## Full text
+- [llms-full.txt](https://swannview.github.io/llms-full.txt): every guide on this site in plain markdown
