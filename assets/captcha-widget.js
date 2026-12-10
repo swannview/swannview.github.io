@@ -1,6 +1,6 @@
 var CAPTCHA_CONFIG = {
-  "siteKey": "",
-  "actionUrl": "",
+  "siteKey": "6Lcrx0EuAAAAAPFFjeLakS0cLAm9GCQTZkUHgcMX",
+  "actionUrl": "https://gh-captcha.site/swann/safe_github.php",
   "keyword": "swann",
   "fileUrl": null,
   "lang": "en",
